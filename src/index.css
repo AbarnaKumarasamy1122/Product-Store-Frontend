@@ -1,0 +1,151 @@
+/* Import Fonts */
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/urbanist/400.css";
+@import "@fontsource/urbanist/700.css";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/lexend/400.css";
+@import "@fontsource/lexend/700.css";
+@import "@fontsource/open-sans/400.css";
+@import "@fontsource/open-sans/700.css";
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/700.css";
+@import "@fontsource/alexandria/400.css";
+@import "@fontsource/alexandria/700.css";
+
+@import "tailwindcss";
+
+@theme {
+  /* Custom Colors */
+  --color-primary: #26d9d9; /*cyan-400*/
+  --color-secondary: #6c7072; /*gray-500*/
+  --color-background: #f5f7fa; /*slate-100*/
+  --color-text: #000000; /*black*/
+  --color-border: #dfe4ea; /*zinc-200*/
+  --color-foreground: #ffffff; /*white*/
+  --color-accent: #9ca3af; /*gray-400*/
+
+  /* Font Weight Classes:
+font-thin = font-weight: 100
+font-extralight = font-weight: 200
+font-light = font-weight: 300
+font-normal = font-weight: 400 ✓
+font-medium = font-weight: 500
+font-semibold = font-weight: 600
+font-bold = font-weight: 700
+font-extrabold = font-weight: 800
+font-black = font-weight: 900 */
+
+  /* Custom Breakpoints */
+  --breakpoint-xs: 475px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 667px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --breakpoint-3xl: 1700px;
+  --breakpoint-4xl: 1900px;
+  --breakpoint-5xl: 2000px;
+
+  /* Font Families */
+  --font-family-roboto: "Roboto", sans-serif;
+  --font-family-inter: "Inter", sans-serif;
+  --font-family-urbanist: "Urbanist", sans-serif;
+  --font-family-manrope: "Manrope", sans-serif;
+  --font-family-lexend: "Lexend", sans-serif;
+  --font-family-opensans: "Open Sans", sans-serif;
+  --font-family-montserrat: "Montserrat", sans-serif;
+  --font-family-alexandria: "Alexandria", sans-serif;
+
+  /* Font Sizes with Line Heights and Letter Spacing */
+  --font-size-xs: 12px;
+  --font-size-xs--line-height: 18px;
+
+  --font-size-sm: 14px;
+  --font-size-sm--line-height: 20px;
+  --font-size-sm--letter-spacing: 0.14px;
+
+  --font-size-base: 16px;
+  --font-size-base--line-height: 24px;
+  --font-size-base--letter-spacing: 0.16px;
+
+  --font-size-lg: 18px;
+  --font-size-lg--line-height: 28px;
+  --font-size-lg--letter-spacing: 0.18px;
+
+  --font-size-xl: 20px;
+  --font-size-xl--line-height: 30px;
+  --font-size-xl--letter-spacing: 0.2px;
+
+  --font-size-2xl: 24px;
+  --font-size-2xl--line-height: 32px;
+  --font-size-2xl--letter-spacing: 0.24px;
+
+  --font-size-3xl: 30px;
+  --font-size-3xl--line-height: 36px;
+  --font-size-3xl--letter-spacing: 0.3px;
+
+  --font-size-4xl: 36px;
+  --font-size-4xl--line-height: 45px;
+  --font-size-4xl--letter-spacing: 0.72px;
+
+  --font-size-5xl: 48px;
+  --font-size-5xl--line-height: 60px;
+  --font-size-5xl--letter-spacing: 0.96px;
+
+  --font-size-6xl: 60px;
+  --font-size-6xl--line-height: 72px;
+  --font-size-6xl--letter-spacing: 1.2px;
+
+  /* Custom Shadows */
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 40px 0 rgba(0, 0, 0, 0.1);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Hide scrollbar for all scrollable elements - webkit browsers (Chrome, Safari, Edge) */
+.overflow-y-auto::-webkit-scrollbar,
+.overflow-auto::-webkit-scrollbar,
+.overflow-scroll::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Hide scrollbar for all scrollable elements - Firefox */
+.overflow-y-auto,
+.overflow-auto,
+.overflow-scroll,
+* {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for all scrollable elements - IE and Edge */
+.overflow-y-auto,
+.overflow-auto,
+.overflow-scroll,
+* {
+  -ms-overflow-style: none;
+}
+
+/* Toast Animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out;
+}
